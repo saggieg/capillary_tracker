@@ -1,0 +1,15 @@
+# Ignore the Virtual Environment (Crucial!)
+venv/
+__pycache__/
+
+# Ignore Mac system files
+.DS_Store
+
+# Ignore huge video files
+*.mp4
+*.mov
+
+# Ignore generated outputs (optional, keeps repo clean)
+*.png
+# We usually ignore data, but if you want to save your results, remove the next line:
+*.csv
